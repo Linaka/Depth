@@ -7,6 +7,14 @@
   const ticketUrl =
     "https://www.eventbrite.com/e/depth-sessions001-house-music-night-hoffs-margate-tickets-1986761825101";
   const djProfiles = {
+    "cobi-smith": {
+      name: "Cobi Smith",
+      copy:
+        "Fusing minimal, groove-driven tracks with euphoric melodies to build evolving sets rooted in vintage sound.",
+      signal: "Floor focused",
+      texture: "Vintage house warmth",
+      pressure: "Rolling energy",
+    },
     "alfie-turner": {
       name: "Alfie Turner",
       copy:
