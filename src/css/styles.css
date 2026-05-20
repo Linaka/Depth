@@ -878,6 +878,14 @@ body.fixed-cta-visible .fixed-cta {
     transform 520ms cubic-bezier(0.19, 1, 0.22, 1);
 }
 
+.lineup__list span.lineup__dj-note {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-top: 0.75em;
+  margin-left: 1em;
+}
+
 .lineup__list li:hover span,
 .lineup__list button:focus-visible span {
   color: #eeeeee;
