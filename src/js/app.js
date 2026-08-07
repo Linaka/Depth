@@ -5,55 +5,24 @@
   const prefersReducedMotion =
     window.matchMedia("(prefers-reduced-motion: reduce)").matches || urlParams.has("instant");
   const ticketUrl =
-    "https://www.eventbrite.com/e/depth-sessions001-house-music-night-hoffs-margate-tickets-1986761825101";
+    "https://www.eventbrite.com/e/depth-sessions-002-open-air-by-the-sea-into-the-darkness-tickets-1993749445261?aff=oddtdtcreator&fbclid=PAdGRleATjFGlwZG9mAmZkaWQWUMD16I_AqrHimB56KM3TqBlSIH9bPGV4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp-yT7Q5_9MHLGWjwJSVk50MX4_BM9WWGRuaj4U30kpKMY3RamZQP10aJkMmU_aem_ycJ34eEmh_84x7qXd20EvA&utm_content=link_in_bio&utm_medium=social&utm_source=ig";
+
   const djProfiles = {
-    "cobi-smith": {
-      name: "Cobi Smith",
+    "jago": {
+      name: "Jago",
       copy:
-        "Fusing minimal, groove-driven tracks with euphoric melodies to build evolving sets rooted in vintage sound.",
-      signal: "Floor focused",
-      texture: "Vintage house warmth",
-      pressure: "Rolling energy",
+        "",
+      signal: "Deep",
+      texture: "Minimal, rolling",
+      pressure: "Slow build ups",
     },
-    "alfie-turner": {
-      name: "Alfie Turner",
+    "ollie-atken": {
+      name: "Ollie Atken",
       copy:
-        "Alfie likes to play a mix texture and groovy his love for deep heavy basslines driven tracks along side the swing of groovy drives his inspiration and passion for selection and production.",
-      signal: "Groovy / driving",
-      texture: "Deep bass / rolling",
-      pressure: "Controlled build",
-    },
-    "billy-young": {
-      name: "Billy Young",
-      copy:
-        "Deep swing and close-focus groove. Built for the point where conversation gives way to sound.",
-      signal: "Deep / rolling",
-      texture: "Low-lit groove",
-      pressure: "Room-led",
-    },
-    gaffa: {
-      name: "GAFFA",
-      copy:
-        "Upbeat punchy basslines that border the limits of house, leaning towards vocal elements at the forefront or subtle in the background, in the aim to bring out a little more than a two step.",
-      signal: "Familiar / vocal-led",
-      texture: "Uptempo / bass-driven",
-      pressure: "Rolling / dynamic",
-    },
-    lou: {
-      name: "Lou",
-      copy:
-        "Minimal deep tech sound with a more upbeat tempo",
-      signal: "Minimal deep tech",
-      texture: "Uptempo and atmospheric",
-      pressure: "Steady with slight tension",
-    },
-    "louis-pardo": {
-      name: "Louis Pardo",
-      copy:
-        "Blending old-school warmth with fresh energy for timeless, moving sound.",
-      signal: "Deep house",
-      texture: "Submerged swing",
-      pressure: "Groove-led",
+        "",
+      signal: "Deep",
+      texture: "Minimal, rolling",
+      pressure: "Slow build ups",
     },
   };
 
