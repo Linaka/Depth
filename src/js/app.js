@@ -16,6 +16,14 @@
       texture: "Minimal, rolling",
       pressure: "Slow build ups",
     },
+    "josh-ward": {
+      name: "Josh Ward",
+      copy:
+        "",
+      signal: "Balearic, Euphoric, Connecting",
+      texture: "Melodic, Emotional, Nostalgic",
+      pressure: "Warmth, Groove, Release",
+    },
     "ollie-atken": {
       name: "Ollie Atken",
       copy:
