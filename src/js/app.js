@@ -3,34 +3,56 @@
   const root = document.documentElement;
   const urlParams = new URLSearchParams(window.location.search);
   const prefersReducedMotion =
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches || urlParams.has("instant");
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+    urlParams.has("instant");
   const ticketUrl =
     "https://www.eventbrite.com/e/depth-sessions-002-open-air-by-the-sea-into-the-darkness-tickets-1993749445261?aff=oddtdtcreator&fbclid=PAdGRleATjFGlwZG9mAmZkaWQWUMD16I_AqrHimB56KM3TqBlSIH9bPGV4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp-yT7Q5_9MHLGWjwJSVk50MX4_BM9WWGRuaj4U30kpKMY3RamZQP10aJkMmU_aem_ycJ34eEmh_84x7qXd20EvA&utm_content=link_in_bio&utm_medium=social&utm_source=ig";
 
   const djProfiles = {
-    "jago": {
+    "cobi-smith": {
+      name: "Cobi Smith",
+      copy: "Fusing minimal, groove-driven tracks with euphoric melodies to build evolving sets rooted in vintage sound.",
+      signal: "Floor focused",
+      texture: "Vintage house warmth",
+      pressure: "Rolling energy",
+    },
+    gaffa: {
+      name: "GAFFA",
+      copy: "",
+      signal: "Familiar / vocal-led",
+      texture: "Uptempo / bass-driven",
+      pressure: "Rolling / dynamic",
+    },
+    jago: {
       name: "Jago",
-      copy:
-        "",
+      copy: "",
       signal: "Deep",
       texture: "Minimal, rolling",
       pressure: "Slow build ups",
     },
     "josh-ward": {
       name: "Josh Ward",
-      copy:
-        "",
+      copy: "",
       signal: "Balearic, Euphoric, Connecting",
       texture: "Melodic, Emotional, Nostalgic",
+      copy: "",
+      signal: "Balearic, Euphoric, Connecting",
+      texture: "Melodic, Emotional, Nastalgic",
       pressure: "Warmth, Groove, Release",
     },
     "ollie-atken": {
       name: "Ollie Atken",
-      copy:
-        "",
+      copy: "",
       signal: "Deep",
       texture: "Minimal, rolling",
       pressure: "Slow build ups",
+    },
+    "lou-pardo": {
+      name: "Lou Pardo",
+      copy: "",
+      signal: "Deep House",
+      texture: "Submerged Swing",
+      pressure: "Groove-led",
     },
   };
 
@@ -84,17 +106,27 @@
     const texture = document.getElementById("dj-modal-texture");
     const pressure = document.getElementById("dj-modal-pressure");
     const triggers = [...document.querySelectorAll("[data-dj-profile]")];
-    const closeButtons = [...document.querySelectorAll("[data-close-dj-modal]")];
+    const closeButtons = [
+      ...document.querySelectorAll("[data-close-dj-modal]"),
+    ];
     let activeTrigger = null;
 
-    if (!modal || !title || !copy || !signal || !texture || !pressure || !triggers.length) {
+    if (
+      !modal ||
+      !title ||
+      !copy ||
+      !signal ||
+      !texture ||
+      !pressure ||
+      !triggers.length
+    ) {
       return;
     }
 
     const getFocusable = () =>
       [
         ...modal.querySelectorAll(
-          'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'
+          'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])',
         ),
       ].filter((element) => element.offsetParent !== null);
 
@@ -122,11 +154,14 @@
 
       modal.classList.remove("is-open");
       body.classList.remove("modal-open");
-      window.setTimeout(() => {
-        modal.hidden = true;
-        activeTrigger?.focus();
-        activeTrigger = null;
-      }, prefersReducedMotion ? 0 : 240);
+      window.setTimeout(
+        () => {
+          modal.hidden = true;
+          activeTrigger?.focus();
+          activeTrigger = null;
+        },
+        prefersReducedMotion ? 0 : 240,
+      );
     };
 
     const trapFocus = (event) => {
@@ -192,7 +227,7 @@
         root: null,
         rootMargin: "0px 0px -10% 0px",
         threshold: 0.16,
-      }
+      },
     );
 
     revealTargets.forEach((target, index) => {
@@ -216,7 +251,7 @@
       },
       {
         threshold: 0.42,
-      }
+      },
     );
 
     phases.forEach((phase) => observer.observe(phase));
@@ -230,7 +265,10 @@
     const update = () => {
       const scrollY = window.scrollY || window.pageYOffset;
       const viewportHeight = window.innerHeight || 1;
-      const maxScroll = Math.max(1, document.body.scrollHeight - viewportHeight);
+      const maxScroll = Math.max(
+        1,
+        document.body.scrollHeight - viewportHeight,
+      );
       const progress = clamp(scrollY / maxScroll, 0, 1);
 
       root.style.setProperty("--scroll-progress", progress.toFixed(4));
@@ -252,9 +290,11 @@
       driftTargets.forEach((target) => {
         const speed = Number(target.dataset.speed || 0.1);
         const rect = target.getBoundingClientRect();
-        const centerOffset = (rect.top + rect.height / 2 - viewportHeight / 2) / viewportHeight;
+        const centerOffset =
+          (rect.top + rect.height / 2 - viewportHeight / 2) / viewportHeight;
         const y = clamp(centerOffset, -1.4, 1.4) * speed * -82;
-        const scale = 1 + clamp(1 - Math.abs(centerOffset), 0, 1) * speed * 0.045;
+        const scale =
+          1 + clamp(1 - Math.abs(centerOffset), 0, 1) * speed * 0.045;
 
         target.style.setProperty("--drift-y", `${y.toFixed(2)}px`);
         target.style.setProperty("--drift-scale", scale.toFixed(4));
