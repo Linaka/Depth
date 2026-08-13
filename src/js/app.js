@@ -16,14 +16,14 @@
       texture: "Vintage house warmth",
       pressure: "Rolling energy",
     },
-    gaffa: {
+    "gaffa": {
       name: "GAFFA",
       copy: "",
       signal: "Familiar / vocal-led",
       texture: "Uptempo / bass-driven",
       pressure: "Rolling / dynamic",
     },
-    jago: {
+    "jago": {
       name: "Jago",
       copy: "",
       signal: "Deep",
@@ -32,9 +32,6 @@
     },
     "josh-ward": {
       name: "Josh Ward",
-      copy: "",
-      signal: "Balearic, Euphoric, Connecting",
-      texture: "Melodic, Emotional, Nostalgic",
       copy: "",
       signal: "Balearic, Euphoric, Connecting",
       texture: "Melodic, Emotional, Nastalgic",
