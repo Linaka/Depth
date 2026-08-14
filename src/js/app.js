@@ -9,12 +9,26 @@
     "https://www.eventbrite.com/e/depth-sessions-002-open-air-by-the-sea-into-the-darkness-tickets-1993749445261?aff=oddtdtcreator&fbclid=PAdGRleATjFGlwZG9mAmZkaWQWUMD16I_AqrHimB56KM3TqBlSIH9bPGV4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp-yT7Q5_9MHLGWjwJSVk50MX4_BM9WWGRuaj4U30kpKMY3RamZQP10aJkMmU_aem_ycJ34eEmh_84x7qXd20EvA&utm_content=link_in_bio&utm_medium=social&utm_source=ig";
 
   const djProfiles = {
+    "abbie-neill": {
+      name: "Abbie Neill",
+      copy: "",
+      signal: "House / Disco / Open-format",
+      texture: "Nostalgic / Big grooves / Left turns",
+      pressure: "Energetic / Playful / Unpredictable",
+    },
     "cobi-smith": {
       name: "Cobi Smith",
       copy: "Fusing minimal, groove-driven tracks with euphoric melodies to build evolving sets rooted in vintage sound.",
       signal: "Floor focused",
       texture: "Vintage house warmth",
       pressure: "Rolling energy",
+    },
+    "georgia-ferda": {
+      name: "Georgia Ferda",
+      copy: "",
+      signal: "Soulful house / Disco-infused / Balearic",
+      texture: "Soul / Funk / Sun-soaked rhythm",
+      pressure: "Warm / Grooving / Feel-good",
     },
     "gaffa": {
       name: "GAFFA",
@@ -30,6 +44,13 @@
       texture: "Minimal, rolling",
       pressure: "Slow build ups",
     },
+    "jasper": {
+      name: "Jasper",
+      copy: "",
+      signal: "Balearic / Soulful house / Classics",
+      texture: "Sunset grooves / Soul / Ibiza influence",
+      pressure: "Warm / Laid-back / Uplifting",
+    },
     "josh-ward": {
       name: "Josh Ward",
       copy: "",
@@ -40,9 +61,9 @@
     "ollie-atken": {
       name: "Ollie Atken",
       copy: "",
-      signal: "Deep",
-      texture: "Minimal, rolling",
-      pressure: "Slow build ups",
+      signal: "Minimal / Deep tech / Underground house",
+      texture: "Rolling bass / Tight percussion / Dark grooves",
+      pressure: "Driving / Late-night / Controlled",
     },
     "lou-pardo": {
       name: "Lou Pardo",
